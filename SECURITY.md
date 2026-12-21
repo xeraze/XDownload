@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Telegram bot with a companion website for downloading video and music, written in TypeScript.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
